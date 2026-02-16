@@ -17,7 +17,7 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-3 mb-4">
               <Image
-                src="/logo.png"
+                src="/X001_green_tech.png"
                 alt="Green Tech Logo"
                 width={40}
                 height={40}

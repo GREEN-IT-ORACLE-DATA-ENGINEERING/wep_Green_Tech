@@ -29,7 +29,7 @@ export default function Navbar() {
           {/* ---- Logo & Brand Name ---- */}
           <Link href="/" className="flex items-center gap-3 group">
             <Image
-              src="/logo.png"
+              src="/X001_green_tech.png"
               alt="Green Tech Logo"
               width={45}
               height={45}

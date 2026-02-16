@@ -59,7 +59,7 @@ export default function HomePage() {
               <div className="relative">
                 <div className="w-80 h-80 bg-[#00d596]/10 rounded-full flex items-center justify-center">
                   <Image
-                    src="/logo.png"
+                    src="/X001_green_tech.png"
                     alt="Green Tech"
                     width={200}
                     height={200}

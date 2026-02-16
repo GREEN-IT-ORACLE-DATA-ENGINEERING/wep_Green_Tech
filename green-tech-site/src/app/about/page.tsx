@@ -184,7 +184,7 @@ export default function AboutPage() {
               <div className="relative">
                 <div className="w-72 h-72 bg-[#00d596]/5 rounded-2xl flex items-center justify-center border border-[#00d596]/20">
                   <Image
-                    src="/logo.png"
+                    src="/X001_green_tech.png"
                     alt="Green Tech Logo"
                     width={180}
                     height={180}
