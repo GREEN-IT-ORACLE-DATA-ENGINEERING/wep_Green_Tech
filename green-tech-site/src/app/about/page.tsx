@@ -206,7 +206,7 @@ export default function AboutPage() {
               <p className="text-gray-600 leading-relaxed mb-4">
                 Green Tech started around a table with a simple question: <strong>what
                 if technology could grow without costing the planet?</strong> Based in
-                Supmere, across from Bricoma in Ain Sebaa, Morocco, we're a team
+                Supemir, across from Bricoma in Ain Sebaa, Morocco, we're a team
                 of curious, driven people who genuinely care about making your
                 project work — not just technically, but sustainably.
               </p>
@@ -311,7 +311,7 @@ export default function AboutPage() {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
             </svg>
             <h3 className="text-2xl font-bold text-white mb-2">
-              Supmere, Ain Sebaa
+              Supemir, Ain Sebaa
             </h3>
             <p className="text-gray-300 text-lg mb-6">
               Across from Bricoma, Ain Sebaa, Morocco

@@ -80,7 +80,7 @@ export default function ContactPage() {
         </svg>
       ),
       label: "Address",
-      value: "Supmere, across from Bricoma, Ain Sebaa, Morocco",
+      value: "Supemir, across from Bricoma, Ain Sebaa, Morocco",
     },
     {
       icon: (
@@ -304,7 +304,7 @@ export default function ContactPage() {
               <div className="mt-8 bg-gradient-to-br from-[#004755] to-[#005f70] rounded-xl p-8 text-white">
                 <h3 className="text-lg font-semibold mb-2">Our Office</h3>
                 <p className="text-gray-300 text-sm leading-relaxed mb-4">
-                  Visit us at our office in Supmere, across from Bricoma, Ain
+                  Visit us at our office in Supemir, across from Bricoma, Ain
                   Sebaa, Morocco. We welcome walk-ins during business hours.
                 </p>
                 <div className="bg-white/10 rounded-lg p-6 flex items-center justify-center">
@@ -314,7 +314,7 @@ export default function ContactPage() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
                     </svg>
                     <p className="text-sm text-gray-300">
-                      Supmere, Ain Sebaa<br />Casablanca, Morocco
+                      Supemir, Ain Sebaa<br />Casablanca, Morocco
                     </p>
                   </div>
                 </div>
@@ -351,7 +351,7 @@ export default function ContactPage() {
               },
               {
                 q: "Where are you located?",
-                a: "We're based in Supmere, across from Bricoma, Ain Sebaa, Morocco. We welcome both local and remote clients.",
+                a: "We're based in Supemir, across from Bricoma, Ain Sebaa, Morocco. We welcome both local and remote clients.",
               },
             ].map((faq) => (
               <div
